@@ -24,7 +24,7 @@ Quais são as principais necessidades?
 ## Proposta de software para gerenciamento de estágios do BCC
 
 
-## Cronograma para desenvolvimento do software
+## Cronograma
 
 Link para o quadro para gestão do projeto referente ao TCC: https://github.com/users/JulianoShinohara/projects/2/
 
