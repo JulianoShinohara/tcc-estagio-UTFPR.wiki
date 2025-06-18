@@ -100,6 +100,10 @@ Durante o período de estágio é necessário:
 
 A cada pelo menos **6 meses** o estagiário e o orientador devem preencher os relatórios ("[Estagiário - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583278)" e "[Orientador - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583279)") e assinados pelo estagiário, orientador responsável pelo estágio.
 
+2.5 Avaliação e Conclusão
+O estagiário deve elaborar Relatório Final de Estágio segundo o modelo "Estagiário - [Modelo de Relatório Final](https://moodle.utfpr.edu.br/mod/url/view.php?id=1583281)" obtendo assinaturas do aluno, supervisor e orientador.
+Assinar e obter assinaturas do supervisor e professor orientador posteriormente encaminhando o relatório final ao Professor Orientador.
+
 ## Situação atual do gerenciamento de estágios do BCC
 
 Como é o controle atual dos estágios do BCC
