@@ -34,7 +34,7 @@ Podem oferecer estágio empresas privadas, órgãos públicos, profissionais lib
 
 1. Estágio Obrigatório (Curricular)
 O estágio obrigatório é uma disciplina integrante da grade curricular do BCC, com carga horária mínima de 360 horas.
-Permitido ser realizado a partir do 6º período.
+Permitido ser realizado a partir do 4º período.
 
 1.1 Objetivos principais:
 * Colocar em prática os conhecimentos aprendidos em sala de aula.
