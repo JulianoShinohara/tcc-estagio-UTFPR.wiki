@@ -113,11 +113,34 @@ Assinar e obter assinaturas do supervisor e professor orientador posteriormente 
 
 ## Situação atual do gerenciamento de estágios do BCC
 
-O gerenciamento de estágios se inicia ao aluno enviar o [Formulário para solicitação de atribuição de professor orientador de estágio para estudantes do BCC](https://moodle.utfpr.edu.br/mod/url/view.php?id=1583276) pois independente do modo (obrigatório ou não obrigatório) esse passo é obrigatório, tendo em vista que o possuir um professor orientador também. Antes de começar um estágio, o plano de estágio deve ser aprovado pelo professor orientador de estágio e pelo Professor Responsável pela Atividade de Estágio (PRAE) do BCC e o termo de compromisso deve ser assinado pela DIREC.
+O processo de gerenciamento de estágios no Bacharelado em Ciência da Computação (BCC) da UTFPR se inicia com o envio, por parte do aluno, do seguinte formulário:
 
-Segundo o Regulamento de Estágio na UTFPR, o plano de estágio deverá ser apresentado pelo estudante no prazo **mínimo de 05 (cinco) dias úteis** antes da data prevista para início da atividade de estágio, para análise e aprovação.
+[Formulário para solicitação de atribuição de professor orientador de estágio para estudantes do BCC](https://moodle.utfpr.edu.br/mod/url/view.php?id=1583276)
 
-O sistema atual é gerenciado de forma manual pelo PRAE do BCC utilizando _Spreed Sheet_ do google, contendo todas informações dos estagio como dados dos estágios, orientadores, relatórios enviados. O problema de ocorrer manualmente é o processo trabalhoso para o PRAE e sendo necessário o professor orientador e o estágiario façam o controle de datas para entrega de relatorios, professores orientadores não têm acesso centralizado ao status dos estágios.      
+Esse passo é obrigatório **independentemente do tipo de estágio** (obrigatório ou não obrigatório), uma vez que é obrigatório contar com um professor orientador designado.
+
+Antes de iniciar o estágio, é necessário:
+
+- Ter o **plano de estágio** aprovado pelo professor orientador e pelo Professor Responsável pela Atividade de Estágio (PRAE) do BCC;
+- Ter o **termo de compromisso** assinado pela DIREC.
+
+De acordo com o Regulamento de Estágio da UTFPR, o plano de estágio deve ser apresentado com **no mínimo 5 (cinco) dias úteis de antecedência** da data prevista para o início da atividade, a fim de viabilizar a análise e aprovação pelos responsáveis.
+
+### Modelo Atual de Gerenciamento
+
+Atualmente, o gerenciamento é feito de forma manual pelo PRAE do BCC, utilizando **planilhas do Google** (_Google Sheets_). Essas planilhas contêm informações sobre:
+
+- Estágios cadastrados;
+- Professores orientadores;
+- Relatórios enviados.
+
+### Problemas do Modelo Atual
+
+Esse modelo manual traz diversos desafios:
+
+- **Sobrecarga para o PRAE**, devido à necessidade de acompanhar individualmente cada estágio;
+- **Falta de controle automatizado** de prazos para entrega de relatórios, exigindo que alunos e professores monitorem as datas por conta própria;
+- **Ausência de um sistema centralizado** que permita aos professores orientadores visualizar o status e o andamento dos estágios sob sua supervisão.  
 
 ## Proposta de software para gerenciamento de estágios do BCC
 
