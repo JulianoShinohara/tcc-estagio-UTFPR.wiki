@@ -144,7 +144,7 @@ Esse modelo manual traz diversos desafios:
 
 ## Proposta de software para gerenciamento de estágios do BCC
 
-O software desenvolvido neste trabalho consiste em uma evolução da planilha eletrônica (_spreadsheet_) atualmente utilizada pelo PRAE, com funcionalidades ampliadas para otimizar a gestão dos estágios curriculares.
+O software desenvolvido neste trabalho consiste na utilização da planilha (_spreadsheet_) atualmente gerada pelo PRAE, com funcionalidades ampliadas para otimizar a gestão dos estágios curriculares.
 
 ### Funcionalidades Principais
 
