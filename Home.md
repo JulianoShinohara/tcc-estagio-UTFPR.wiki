@@ -33,28 +33,34 @@ Podem oferecer estágio empresas privadas, órgãos públicos, profissionais lib
 ## Estágio curricular do BCC
 
 1. Estágio Obrigatório (Curricular)
+
 O estágio obrigatório é uma disciplina integrante da grade curricular do BCC, com carga horária mínima de 360 horas.
 Permitido ser realizado a partir do 4º período.
 
 1.1 Objetivos principais:
+
 * Colocar em prática os conhecimentos aprendidos em sala de aula.
 * Desenvolver competências técnicas e profissionais, além de promover a adaptação ao ambiente de trabalho.
 * Fortalecer a integração entre a UTFPR e empresas ou instituições ligadas ao setor de Computação.
 
 1.2 Requisitos para Matrícula
+
 Para se matricular, o estudante necessita
 * Estar regularmente matriculado no curso e ter cumprido os pré-requisitos definidos no PPC.
 * Ter o Termo de Compromisso de Estágio (TCE) assinado e o Plano de Estágio (PE) aprovado previamente.
 
 1.3 Onde o Estágio Pode Ser Realizado
+
 O estágio pode ser feito em empresas, órgãos públicos, centros de pesquisa ou até na própria UTFPR, desde que as atividades estejam relacionadas à área de Computação.
 
 1.4 Critérios para a homologação da Unidade Concedente de Estágio (UCE)
+
 * As atividades devem estar alinhadas à formação do curso.
 * A infraestrutura da empresa ou instituição deve ser adequada (seja para atividades presenciais ou remotas).
 * A supervisão deve ser feita por um profissional com graduação na área de Computação ou com, no mínimo, dois anos de experiência comprovada no setor.
 
 1.5 Carga Horária e Jornada
+
 A jornada de estágio pode variar conforme o período letivo:
 * Durante o período letivo: até 6 horas por dia, totalizando 20 horas por semana.
 * Fora do período letivo: até 6 horas por dia, totalizando 30 horas por semana.
@@ -92,6 +98,7 @@ Para se matricular, o estudante precisa:
 O estágio pode ser feito em empresas, órgãos públicos, centros de pesquisa ou até na própria UTFPR, desde que as atividades estejam relacionadas à área de Computação.
 
 2.3 Critérios para a homologação da Unidade Concedente de Estágio (UCE)
+
 - As atividades devem estar alinhadas à formação do curso.
 - A infraestrutura da empresa ou instituição deve ser adequada (seja para atividades presenciais ou remotas).
 - A supervisão deve ser feita por um profissional com graduação na área de Computação ou com, no mínimo, dois anos de experiência comprovada no setor.
@@ -162,11 +169,13 @@ O software desenvolvido neste trabalho consiste na utilização da planilha (_sp
   - Data limite para apresentação perante a banca
 
 2. Sistema de Notificações
+
 - **Alertas automáticos** para:
   - Estagiários (prazos de documentos)
   - Orientadores (visitas e avaliações)
 
 3. Acesso e Atualização
+
 - **Interface colaborativa** que permite:
   - Visualização do status dos estágios
   - Acompanhamento de prazos
