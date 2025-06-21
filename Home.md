@@ -60,11 +60,13 @@ A jornada de estágio pode variar conforme o período letivo:
 * Fora do período letivo: até 6 horas por dia, totalizando 30 horas por semana.
 
 1.6 Durante o período de estágio é necessário
+
 * Após transcorridas 100 horas do estágio o Orientador deve realizar a visita ao estágio e preencher o relatório "[Orientador - Relatório de Visita a UCE](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583277)" ontendo assinaturas do supervisor e estagiário.
 
 * A cada pelo menos **6 meses** o estagiário e o orientador devem preencher os relatórios ("[Estagiário - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583278)" e "[Orientador - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583279)") e assinados pelo estagiário, orientador responsável pelo estágio. 
 
 1.7 Avaliação e Conclusão
+
 O estudante será acompanhado por:
 - Um professor orientador da UTFPR (do BCC),
 - Um supervisor indicado pela UCE.
@@ -76,14 +78,17 @@ Ao final do estágio, será exigida:
 Nota mínima para aprovação: 6,0 (considerando o conteúdo do relatório, apresentação e avaliação).
 
 2. Estágio Não Obrigatório (Extracurricular)
+
 Essa modalidade é opcional e tem caráter complementar à formação acadêmica do estudante, podendo participar estudantes a partir do 2º período que ainda não tenham concluído todas as disciplinas obrigatórias do curso.
 
 2.1 Requisitos para Matrícula
+
 Para se matricular, o estudante precisa:
 * Estar regularmente matriculado no curso e ter cumprido os pré-requisitos definidos no PPC.
 * Ter o Termo de Compromisso de Estágio (TCE) assinado e o Plano de Estágio (PE) aprovado previamente.
 
 2.2 Onde o Estágio Pode Ser Realizado
+
 O estágio pode ser feito em empresas, órgãos públicos, centros de pesquisa ou até na própria UTFPR, desde que as atividades estejam relacionadas à área de Computação.
 
 2.3 Critérios para a homologação da Unidade Concedente de Estágio (UCE)
@@ -92,6 +97,7 @@ O estágio pode ser feito em empresas, órgãos públicos, centros de pesquisa o
 - A supervisão deve ser feita por um profissional com graduação na área de Computação ou com, no mínimo, dois anos de experiência comprovada no setor.
 
 2.4 Carga Horária e Jornada
+
 A jornada de estágio pode variar conforme o período letivo:
 - Durante o período letivo: até 6 horas por dia, totalizando 20 horas por semana.
 - Fora do período letivo: até 6 horas por dia, totalizando 30 horas por semana.
@@ -101,20 +107,46 @@ Durante o período de estágio é necessário:
 A cada pelo menos **6 meses** o estagiário e o orientador devem preencher os relatórios ("[Estagiário - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583278)" e "[Orientador - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583279)") e assinados pelo estagiário, orientador responsável pelo estágio.
 
 2.5 Avaliação e Conclusão
+
 O estagiário deve elaborar Relatório Final de Estágio segundo o modelo "Estagiário - [Modelo de Relatório Final](https://moodle.utfpr.edu.br/mod/url/view.php?id=1583281)" obtendo assinaturas do aluno, supervisor e orientador.
 Assinar e obter assinaturas do supervisor e professor orientador posteriormente encaminhando o relatório final ao Professor Orientador.
 
 ## Situação atual do gerenciamento de estágios do BCC
 
-Como é o controle atual dos estágios do BCC
+O gerenciamento de estágios se inicia ao aluno enviar o [Formulário para solicitação de atribuição de professor orientador de estágio para estudantes do BCC](https://moodle.utfpr.edu.br/mod/url/view.php?id=1583276) pois independente do modo (obrigatório ou não obrigatório) esse passo é obrigatório, tendo em vista que o possuir um professor orientador também. Antes de começar um estágio, o plano de estágio deve ser aprovado pelo professor orientador de estágio e pelo Professor Responsável pela Atividade de Estágio (PRAE) do BCC e o termo de compromisso deve ser assinado pela DIREC.
 
-Quais são os principais problemas?
+Segundo o Regulamento de Estágio na UTFPR, o plano de estágio deverá ser apresentado pelo estudante no prazo **mínimo de 05 (cinco) dias úteis** antes da data prevista para início da atividade de estágio, para análise e aprovação.
 
-Quais são as principais necessidades?
-
+O sistema atual é gerenciado de forma manual pelo PRAE do BCC utilizando _Spreed Sheet_ do google, contendo todas informações dos estagio como dados dos estágios, orientadores, relatórios enviados. O problema de ocorrer manualmente é o processo trabalhoso para o PRAE e sendo necessário o professor orientador e o estágiario façam o controle de datas para entrega de relatorios, professores orientadores não têm acesso centralizado ao status dos estágios.      
 
 ## Proposta de software para gerenciamento de estágios do BCC
 
+O software desenvolvido neste trabalho consiste em uma evolução da planilha eletrônica (_spreadsheet_) atualmente utilizada pelo PRAE, com funcionalidades ampliadas para otimizar a gestão dos estágios curriculares.
+## Funcionalidades Principais
+
+1. Centralização de Informações
+
+- **Dados armazenados**:
+  - Informações completas sobre cada estágio
+  - Histórico de atividades
+
+- **Prazos monitorados**:
+  - Visita técnica do orientador
+  - Entrega de relatórios parciais do estagiário
+  - Entrega de relatórios parciais do orientador
+  - Submissão do relatório final
+  - Data limite para apresentação perante a banca
+
+2. Sistema de Notificações
+- **Alertas automáticos** para:
+  - Estagiários (prazos de documentos)
+  - Orientadores (visitas e avaliações)
+
+3. Acesso e Atualização
+- **Interface colaborativa** que permite:
+  - Visualização do status dos estágios
+  - Acompanhamento de prazos
+  - Atualização de informações
 
 ## Cronograma
 
