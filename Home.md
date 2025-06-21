@@ -122,7 +122,8 @@ O sistema atual é gerenciado de forma manual pelo PRAE do BCC utilizando _Spree
 ## Proposta de software para gerenciamento de estágios do BCC
 
 O software desenvolvido neste trabalho consiste em uma evolução da planilha eletrônica (_spreadsheet_) atualmente utilizada pelo PRAE, com funcionalidades ampliadas para otimizar a gestão dos estágios curriculares.
-## Funcionalidades Principais
+
+### Funcionalidades Principais
 
 1. Centralização de Informações
 
