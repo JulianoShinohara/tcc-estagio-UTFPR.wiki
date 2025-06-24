@@ -15,7 +15,6 @@ Embora não seja exigido para a conclusão do curso, o estágio não obrigatóri
 Carga horária máxima de:
 
 * 6 horas por dia e 30 horas por semana para estudantes do ensino superior e técnico;
-* 4 horas por dia e 20 horas por semana para estudantes da educação básica.
 * Duração máxima de dois anos na mesma empresa (com exceção de pessoas com deficiência).
 * Direito a recesso remunerado de 30 dias para estágios com duração igual ou superior a um ano.
 * Necessidade de vínculo entre o estágio e o projeto pedagógico do curso.
@@ -62,12 +61,12 @@ O estágio pode ser feito em empresas, órgãos públicos, centros de pesquisa o
 1.5 Carga Horária e Jornada
 
 A jornada de estágio pode variar conforme o período letivo:
-* Durante o período letivo: até 6 horas por dia, totalizando 20 horas por semana.
-* Fora do período letivo: até 6 horas por dia, totalizando 30 horas por semana.
+* Durante o período letivo: até 6 horas por dia, totalizando 30 horas por semana.
+* O estágio relativo a cursos que alternam teoria e prática, nas semanas em que não estão programadas aulas presenciais, poderá ter jornada de até 40  horas semanais.
 
 1.6 Durante o período de estágio é necessário
 
-* Após transcorridas 100 horas do estágio o Orientador deve realizar a visita ao estágio e preencher o relatório "[Orientador - Relatório de Visita a UCE](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583277)" ontendo assinaturas do supervisor e estagiário.
+* Após transcorridas 100 horas do estágio o Orientador deve realizar a visita ao estágio e preencher o relatório "[Orientador - Relatório de Visita a UCE](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583277)" obtendo assinaturas do supervisor e estagiário.
 
 * A cada pelo menos **6 meses** o estagiário e o orientador devem preencher os relatórios ("[Estagiário - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583278)" e "[Orientador - Relatório Parcial de Estágio](https://moodle.utfpr.edu.br/mod/resource/view.php?id=1583279)") e assinados pelo estagiário, orientador responsável pelo estágio. 
 
@@ -135,7 +134,7 @@ De acordo com o Regulamento de Estágio da UTFPR, o plano de estágio deve ser a
 
 ### Modelo Atual de Gerenciamento
 
-Atualmente, o gerenciamento é feito de forma manual pelo PRAE do BCC, utilizando **planilhas do Google** (_Google Sheets_). Essas planilhas contêm informações sobre:
+Atualmente, o gerenciamento é feito de forma manual pelo Professor Responsável pelas Atividades de Estágio (PRAE) do Bacharelado em Ciência da Computação (BCC) da UTFPR-CM, utilizando **planilhas do Google** (_Google Sheets_). Essas planilhas contêm informações sobre:
 
 - Estágios cadastrados;
 - Professores orientadores;
