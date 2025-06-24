@@ -134,8 +134,7 @@ De acordo com o Regulamento de Estágio da UTFPR, o plano de estágio deve ser a
 
 ### Modelo Atual de Gerenciamento
 
-Atualmente, o gerenciamento é feito de forma manual pelo Professor Responsável pelas Atividades de Estágio (PRAE) do Bacharelado em Ciência da Computação (BCC) da UTFPR-CM, utilizando **planilhas do Google** [Modelo de Relatório Final](https://docs.google.com/spreadsheets/d/1Uzw-HawUXS3MZkADNnznlM3lwIJN0HQb1gOoDuTLpog/edit?usp=sharing). 
-
+Atualmente, o gerenciamento é feito de forma manual pelo Professor Responsável pelas Atividades de Estágio (PRAE) do Bacharelado em Ciência da Computação (BCC) da UTFPR-CM, utilizando **planilhas do Google**. No seguinte link é possível visualizar um exemplo: [planilha de monitoramento de estágios](https://docs.google.com/spreadsheets/d/1Uzw-HawUXS3MZkADNnznlM3lwIJN0HQb1gOoDuTLpog/edit?usp=sharing). Essa planilha atualmente só é divulgada para os professores do DACOM. 
 
 Essas planilhas contêm informações sobre:
 
@@ -144,6 +143,8 @@ Essas planilhas contêm informações sobre:
 - Relatórios enviados.
 
 ### Problemas do Modelo Atual
+
+Atualmente existem 414 estudantes regularmente matriculados no Bacharelado em Ciência da Computação da UTFPR-CM. Cada um desses estudantes deve fazer no mínimo um estágio obrigatório durante o curso. No entanto, geralmente a maioria dos estudantes faz mais de um estágio obrigatório/não obrigatório durante o curso por motivos financeiros e/ou profissionais. Por exemplo, em 2024 existiam 125 orientações de estágios em andamento no BCC. Até junho de 2025 já estão registradas 85 orientações de estágios em andamento. O que gera um grande volume de estágios sendo realizados todo o semestre. Como já mencionado, existem várias ações que devem ser executadas para cada estágio, por exemplo, elaboração de relatórios de acompanhamento.
 
 Esse modelo manual traz diversos desafios:
 
