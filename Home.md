@@ -134,7 +134,10 @@ De acordo com o Regulamento de Estágio da UTFPR, o plano de estágio deve ser a
 
 ### Modelo Atual de Gerenciamento
 
-Atualmente, o gerenciamento é feito de forma manual pelo Professor Responsável pelas Atividades de Estágio (PRAE) do Bacharelado em Ciência da Computação (BCC) da UTFPR-CM, utilizando **planilhas do Google** (_Google Sheets_). Essas planilhas contêm informações sobre:
+Atualmente, o gerenciamento é feito de forma manual pelo Professor Responsável pelas Atividades de Estágio (PRAE) do Bacharelado em Ciência da Computação (BCC) da UTFPR-CM, utilizando **planilhas do Google** [Modelo de Relatório Final](https://docs.google.com/spreadsheets/d/1Uzw-HawUXS3MZkADNnznlM3lwIJN0HQb1gOoDuTLpog/edit?usp=sharing). 
+
+
+Essas planilhas contêm informações sobre:
 
 - Estágios cadastrados;
 - Professores orientadores;
